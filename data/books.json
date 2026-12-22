@@ -1,0 +1,71 @@
+{
+  "site": {
+    "name": "LarkNote Guides",
+    "title": "Korea Living Guides",
+    "tagline": "Practical English eBooks for Expats in Korea",
+    "description": "Korea Living Guides — short, practical English eBooks for foreigners settling into Korea. Housing, paperwork and everyday systems, explained in the order things actually happen. A new guide every week.",
+    "url": "https://guides.larknote.kr",
+    "email": "fkrwn812@gmail.com",
+    "magazine_url": "https://larknote.kr"
+  },
+  "books": [
+    {
+      "id": "first-90-days-in-korea",
+      "cover": "assets/cover-first-90-days-in-korea.jpg",
+      "category": "Housing",
+      "title": "First 90 Days in Korea: Don't Lose Your Deposit",
+      "subtitle": "How Foreigners Rent a Home in Korea Without Getting Burned — Jeonse, Wolse, and the Paperwork That Actually Protects You",
+      "cover_line": "Jeonse, Wolse & the Paperwork That Actually Protects You",
+      "author": "Larknote",
+      "format": "Kindle Edition",
+      "sold_by": "Amazon.com Services LLC",
+      "price": "$4.99",
+      "price_amount": "4.99",
+      "currency": "USD",
+      "published": "December 21, 2026",
+      "published_iso": "2026-12-21",
+      "pages": 42,
+      "language": "English",
+      "file_size": "182 KB",
+      "asin": "B0HTTB363X",
+      "amazon_url": "https://www.amazon.com/dp/B0HTTB363X",
+      "card_summary": "Renting your first home in Korea without getting burned: jeonse and wolse explained honestly, the property registry you must check before signing, the move-in-day steps that create your rights, and the paperwork that actually protects your deposit.",
+      "about": [
+        "The apartment looked perfect. That is exactly when foreigners lose their deposit in Korea.",
+        "First 90 Days in Korea: Don't Lose Your Deposit goes deep on one decision only: renting your first home in Korea without getting burned. No sightseeing lists. No generic app roundups. Just jeonse and wolse explained honestly, the registry you must check before signing, the move-in-day race most newcomers never hear about, and the paperwork that actually puts you in line to get your money back.",
+        "Korea is not a dangerous place to rent, and tenants here have strong legal protection. But the protection is not automatic. It switches on only if you do a few unglamorous things in the right order: check the property registry, report your address, get a fixed date stamped on the contract, and — when you can — buy deposit-return insurance. This book shows you that order, step by step, and says plainly what to confirm at your community service center (주민센터), the immigration office, HiKorea, or with a qualified professional. Rules were checked in December 2026."
+      ],
+      "inside": [
+        "Why jeonse is a loan to your landlord, not \"free rent\"",
+        "The only question that matters: who gets paid before you?",
+        "How to read the property registry (deunggibu) without a law degree",
+        "The villa trap, the officetel trap, and other pretty rooms",
+        "Agent pressure scripts, translated — and the calm sentence that stops them",
+        "Contract day and move-in day, step by step, in the right order",
+        "Address reporting and the fixed date (hwakjeong ilja) for foreign residents",
+        "Deposit-return insurance (HUG, HF, SGI): when it helps, when refusal is a warning",
+        "Getting your deposit back at move-out, and what to do when it goes wrong",
+        "One-page checklist, Korean phrases to show on your phone, and red flags that mean walk away"
+      ],
+      "contents": [
+        "The Apartment Looked Perfect",
+        "Jeonse Is Not \"Free Rent\"",
+        "The Only Question That Matters: Who Gets Paid Before You?",
+        "Reading the Registry Without a Law Degree",
+        "The Villa Trap, the Officetel Trap, and Other Pretty Rooms",
+        "Agents, Listings, and the Polite Pressure Machine",
+        "The Contract Day: Slow Down on Purpose",
+        "Move-In Day Is a Race You Didn't Know You Entered",
+        "Insurance: The Boring Product That Lets You Sleep",
+        "Living There: Repairs, Fees, and Not Making Enemies",
+        "Leaving: Getting the Deposit Back Is a Second Job",
+        "When It Goes Wrong",
+        "Appendix A. One-Page Checklist",
+        "Appendix B. Korean Phrases to Show, Not Say",
+        "Appendix C. Red Flags: Walk Away"
+      ],
+      "audience": "Students, teachers, researchers, and workers arriving in Korea for more than 90 days — and anyone about to sign a first lease in Korea, whether on a jeonse or a wolse deposit. It is a survival brief, not a law textbook: short, practical, and honest about its limits, with the rules checked in December 2026.",
+      "next": "Next in the LarkNote Korea series: the paperwork after the home — residence card, bank, phone, and health insurance, in the order that actually works. New guides are added to this shelf every week."
+    }
+  ]
+}
