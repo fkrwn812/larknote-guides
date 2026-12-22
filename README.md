@@ -83,4 +83,5 @@ Preview locally: `python3 -m http.server 8000` then open http://localhost:8000/.
 
 - Cream paper `#FAF8F4`, charcoal `#1A1A1A`, forest green `#184A38` for accents and the primary button.
 - Serif headings, sans-serif body, hairline rules, generous whitespace. No gradients, no rounded chips, no emoji, no highlighter marks.
-- One stylesheet, no external fonts, no JavaScript required to read the pages.
+- One stylesheet, no external requests, no JavaScript required to read the pages.
+- Fonts are self-hosted in `assets/fonts/` (SIL Open Font License): **Source Serif 4** for headings, **Inter** for body text. Korean words fall back to the reader's system Korean font.
