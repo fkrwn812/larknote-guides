@@ -8,6 +8,26 @@
     "email": "fkrwn812@gmail.com",
     "magazine_url": "https://larknote.kr"
   },
+  "upcoming": [
+    {
+      "id": "residence-card-alien-registration",
+      "category": "Immigration",
+      "title": "Residence Card & Alien Registration",
+      "line": "The ARC application, HiKorea booking and the documents that go with each visa status — in the order the immigration office asks for them."
+    },
+    {
+      "id": "banking-sim-phone-plans",
+      "category": "Everyday",
+      "title": "Banking, SIM & Phone Plans",
+      "line": "Opening a Korean bank account, getting a SIM and choosing a phone plan without overpaying — what foreigners can and cannot sign up for."
+    },
+    {
+      "id": "health-insurance-taxes",
+      "category": "Health & Tax",
+      "title": "Health Insurance & Taxes",
+      "line": "National Health Insurance enrolment, the monthly bill and your first Korean tax return, explained without the jargon."
+    }
+  ],
   "books": [
     {
       "id": "first-90-days-in-korea",

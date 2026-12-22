@@ -12,7 +12,8 @@ Practical English eBooks for expats in Korea. A small, static [GitHub Pages](htt
 |---|---|
 | `data/books.json` | **The only file you edit when a new book goes live.** All book facts and copy. |
 | `build.py` | Reads `data/books.json` and writes `index.html`, `books/<id>/index.html`, `sitemap.xml`. |
-| `assets/style.css` | One stylesheet for the whole site (cream `#FAF8F4`, charcoal `#1A1A1A`, forest green `#184A38`). |
+| `assets/style.css` | One stylesheet for the whole site (forest green `#143328`, paper cream `#FAF7F0` / `#F2ECE0`, amber `#D8A12F`, charcoal `#1C1C1C`). |
+| `assets/hero-seoul.jpg` | Hub hero photo (Seoul alley with a bookshop window, 1344 × 756 px). |
 | `assets/cover-<id>.jpg` | Book covers (JPEG, 1000 × 1600 px, ~130 KB). |
 | `index.html` | Hub page — generated. Do not edit by hand. |
 | `books/<id>/index.html` | Book landing page — generated. Do not edit by hand. |
@@ -58,6 +59,8 @@ Practical English eBooks for expats in Korea. A small, static [GitHub Pages](htt
    **Rule:** only put facts you actually verified on the live Amazon product page / KDP email (title, subtitle, price, publication date, page count, ASIN, description). Never estimate a price or page count.
    Items in `contents` that start with `Appendix` are printed as an unnumbered list under the chapters.
 
+   **Coming Next cards:** the hub's “Upcoming on the Shelf” cards come from the top-level `upcoming` list in `data/books.json` (id, category, title, line). The build skips any upcoming item whose `id` is already published and numbers the rest automatically after the last book — so when a guide goes live, just add it to `books`; its roadmap card disappears on the next build.
+
 3. **Build and publish:**
 
    ```bash
@@ -81,7 +84,8 @@ Preview locally: `python3 -m http.server 8000` then open http://localhost:8000/.
 
 ## Design notes
 
-- Cream paper `#FAF8F4`, charcoal `#1A1A1A`, forest green `#184A38` for accents and the primary button.
-- Serif headings, sans-serif body, hairline rules, generous whitespace. No gradients, no rounded chips, no emoji, no highlighter marks.
+- Editorial bookshop feel: deep forest green `#143328` hero and sticky header, warm paper cream `#FAF7F0` with `#F2ECE0` bands, amber accent `#D8A12F` (text-safe `#946A12` on cream), charcoal `#1C1C1C` text.
+- Serif display headings, sans body, hairline rules, generous whitespace. No bright gradients, rounded chips, emoji or highlighter marks.
+- The hub spotlights the latest book (`Featured Guide`) with a CSS 3D cover mockup, a pull quote and three key takeaways; earlier books appear in an `Earlier Guides` list once there is more than one.
 - One stylesheet, no external requests, no JavaScript required to read the pages.
 - Fonts are self-hosted in `assets/fonts/` (SIL Open Font License): **Source Serif 4** for headings, **Inter** for body text. Korean words fall back to the reader's system Korean font.
